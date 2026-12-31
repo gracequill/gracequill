@@ -11,10 +11,10 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="https://media.tenor.com/C7V8E91_zSIAAAA1/project-hail-mary-hug-rocky-project-hail-mary.webp" alt="grace" width="500" />
+      <img src="https://i.ibb.co/fY8WvK0Y/6d8a507d1a51487371530f6033344a57.gif" alt="First GIF" width="250" />
     </td>
     <td width="50%" align="center">
-      <img src="https://i.ibb.co/fY8WvK0Y/6d8a507d1a51487371530f6033344a57.gif" alt="peter" width="475" />
+      <img src="https://media.tenor.com/C7V8E91_zSIAAAA1/project-hail-mary-hug-rocky-project-hail-mary.webp" alt="Second GIF" width="250" />
     </td>
   </tr>
 </table>
