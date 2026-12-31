@@ -11,10 +11,10 @@
 <table align="center">
   <tr>
     <td width="50%" align="center">
-      <img src="https://i.ibb.co/fY8WvK0Y/6d8a507d1a51487371530f6033344a57.gif" alt="meaf" width="400" />
+      <img src="https://i.ibb.co/fY8WvK0Y/6d8a507d1a51487371530f6033344a57.gif" alt="meaf" width="370" />
     </td>
     <td width="50%" align="center">
-      <img src="https://media.tenor.com/qLcAqqPrIL4AAAAM/ryland-grace-rocky.gif" alt="meep" width="400" />
+      <img src="https://media.tenor.com/qLcAqqPrIL4AAAAM/ryland-grace-rocky.gif" alt="meep" width="370" />
     </td>
   </tr>
 </table>
